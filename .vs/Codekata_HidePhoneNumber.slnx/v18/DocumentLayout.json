@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GitStudy\\Codekata_HidePhoneNumber\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E8C86F-F168-498D-A050-72C719E34DD7}|Codekata_HidePhoneNumber\\Codekata_HidePhoneNumber.vcxproj|C:\\GitStudy\\Codekata_HidePhoneNumber\\Codekata_HidePhoneNumber\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B5E8C86F-F168-498D-A050-72C719E34DD7}|Codekata_HidePhoneNumber\\Codekata_HidePhoneNumber.vcxproj|solutionrelative:Codekata_HidePhoneNumber\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "solution.cpp",
+              "DocumentMoniker": "C:\\GitStudy\\Codekata_HidePhoneNumber\\Codekata_HidePhoneNumber\\solution.cpp",
+              "RelativeDocumentMoniker": "Codekata_HidePhoneNumber\\solution.cpp",
+              "ToolTip": "C:\\GitStudy\\Codekata_HidePhoneNumber\\Codekata_HidePhoneNumber\\solution.cpp",
+              "RelativeToolTip": "Codekata_HidePhoneNumber\\solution.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-30T01:20:49.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
